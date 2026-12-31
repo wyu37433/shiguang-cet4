@@ -1,0 +1,28 @@
+/* Local typography, anchored panel on desktop and a bottom sheet on touch devices. */
+button.inlineWord.lensWord,#studio button.inlineWord.lensWord,.reader .choices button.lensWord{display:inline;vertical-align:baseline;font:inherit;letter-spacing:inherit;border:0;color:inherit;background:none;padding:0;margin:0;border-radius:3px;white-space:normal;text-align:inherit;line-height:inherit;overflow-wrap:anywhere;cursor:pointer;text-decoration:none;user-select:text;-webkit-user-select:text;touch-action:manipulation}
+button.inlineWord.lensWord:is(:hover,:focus-visible,[data-looking]),#studio button.inlineWord.lensWord:is(:hover,:focus-visible,[data-looking]),.reader .choices button.lensWord:hover{background:#4593ec21;color:var(--blue,#146bc3);text-decoration:underline;text-underline-offset:.18em}
+dialog.lensSheet,#studio dialog.lensSheet{--lc:#1262bf;--ls:#526582;--lp:#f9fcfff5;--li:#192e4b;--lb:#245ca412;--ll:#245ca41c;z-index:1000;position:fixed;inset:auto;margin:0;box-sizing:border-box;width:min(408px,calc(100vw - 28px));max-width:none;max-height:min(75dvh,580px);overflow:auto;overscroll-behavior:contain;background:var(--lp);backdrop-filter:blur(28px) saturate(1.35);-webkit-backdrop-filter:blur(28px) saturate(1.35);box-shadow:0 14px 80px #09214638,0 3px 14px #01204616,inset 0 1px 1px #ffffff6b;border:1px solid #fff9;border-radius:24px;color:var(--li);padding:12px 18px 17px;font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;text-align:left;overflow-wrap:anywhere}
+.dark dialog.lensSheet,.dark #studio dialog.lensSheet{--lc:#8dc4ff;--ls:#bdcde6;--lp:#162a43f7;--li:#eef6ff;--lb:#92baff17;--ll:#abbfe532;border-color:#ffffff30}
+dialog.lensSheet::backdrop{background:#0b224c17}
+.lensTop,.lensTop span,.lensTop>div,.lensTerm,.lensBottom,.lensForms{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.lensTop{justify-content:space-between;color:var(--ls);font-size:13px;font-weight:560}
+.lensTop>div{gap:3px}
+dialog.lensSheet button,#studio dialog.lensSheet button{display:inline-flex;align-items:center;justify-content:center;border:0;min-width:34px;min-height:34px;gap:6px;padding:6px;border-radius:50px;margin:0;background:var(--lb);color:var(--lc);font-size:13px;font-weight:560;cursor:pointer}
+dialog.lensSheet button:disabled,#studio dialog.lensSheet button:disabled{opacity:.48;cursor:default}
+dialog.lensSheet button:hover:not(:disabled),#studio dialog.lensSheet button:hover:not(:disabled){background:var(--ll)}
+.lensTerm{margin-top:5px;gap:12px;line-height:1.2;letter-spacing:-.02em}
+.lensTerm b{font-size:clamp(23px,3vw,30px);font-weight:670}
+.lensForms,.lensSource,.lensMsg{font-size:13px;margin-top:7px;color:var(--ls);column-gap:13px}
+.lensForms span:lang(en){font:16px/1.55 "Arial",sans-serif}
+.lensMean{margin-top:12px;font-weight:520;font-size:16px;white-space:pre-line}
+.lensUse{font:16px/1.58 Georgia,"Times New Roman",serif;color:var(--li);margin-top:13px;padding:11px 13px;background:var(--lb);border-radius:14px}
+.lensUse mark,#studio .lensUse mark{background:#ffca4d70;color:inherit;border-radius:4px;padding:0 2px}
+.lensBottom:not(:empty){padding-top:12px;gap:10px}
+dialog.lensSheet .lensBottom button,#studio dialog.lensSheet .lensBottom button{padding-inline:13px;min-height:36px}
+@media(max-width:699px){
+ dialog.lensSheet,#studio dialog.lensSheet{bottom:max(9px,env(safe-area-inset-bottom));left:9px;width:calc(100% - 18px);max-height:74dvh;padding:13px 16px 18px;border-radius:25px}
+ dialog.lensSheet button,#studio dialog.lensSheet button{min-width:39px;min-height:39px}
+ dialog.lensSheet::backdrop{background:#061b4036}
+}
+@keyframes lensArrive{from{opacity:.1;transform:translateY(7px) scale(.98)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){.lensSheet[open],.lensBody{animation:lensArrive .17s ease-out both}}

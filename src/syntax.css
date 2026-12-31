@@ -1,0 +1,37 @@
+.syntaxUI{--syn-accent:var(--blue,#1768c4);--syn-tint:#3987da13;--syn-line:var(--trace,#6880a126);--syn-muted:var(--dim,var(--muted,#536a85));--syn-main:var(--ink,#1c334f);--syn-card:var(--alpha,var(--paper,#fff));--syn-pass:var(--ok,#02744f);--syn-miss:var(--no,#b02e35);color:var(--syn-main);min-width:0;line-height:1.64;overflow-wrap:anywhere;text-align:left;font-size:14px}
+.dark .syntaxUI{--syn-accent:var(--blue,#96c8ff);--syn-pass:var(--ok,#7ce5bd);--syn-miss:var(--no,#ffaca4);--syn-tint:#759cfa21}
+.syntaxHint{margin:6px 0 13px}
+.syntaxUI button.synPrompt,#studio .syntaxUI button.synPrompt,.syntaxUI .synVerdict button,#studio .syntaxUI .synVerdict button{display:inline-flex;align-items:center;color:var(--syn-accent);background:var(--syn-tint);font-weight:560;gap:6px;padding:6px 11px;min-height:33px;font-size:13px;border-radius:24px}
+.synPrompt[aria-expanded=true] svg:last-child,.synRows details[open] summary svg{transform:rotate(180deg)}
+.synCue{padding:10px 13px;margin-top:7px;border-radius:12px;background:var(--syn-tint);font-weight:500}
+.synReview{margin:14px auto 12px;max-width:900px}
+.synLabel{font-weight:650;display:flex;align-items:center;flex-wrap:wrap;gap:7px;color:var(--syn-accent);font-size:14px}
+.synFilled{padding:10px 0 13px;font-size:16px;line-height:1.55}
+.synFilled mark,.synTest mark,#studio .synFilled mark,#studio .synTest mark{background:#24aa7525;color:var(--syn-pass);border-radius:4px;padding:0 2px;font-weight:650}
+.synExplain{display:grid;gap:10px}
+.synExplain>div{display:flex;gap:10px;align-items:baseline}
+.synExplain>div>b{flex:none;text-align:center;font-size:12px;font-weight:650;line-height:22px;width:22px;height:22px;color:var(--syn-accent);background:var(--syn-tint);border-radius:50%}
+.synExplain>div>div>span{display:block;font-size:12px;letter-spacing:.04em;font-weight:650;color:var(--syn-muted);padding-bottom:2px}
+.synRows{margin:15px 0;border:1px solid var(--syn-line);background:var(--syn-card);border-radius:16px;overflow:hidden}
+.synRows details+details{border-top:1px solid var(--syn-line)}
+.synRows summary{display:flex;align-items:center;gap:8px;cursor:pointer;padding:10px 13px;min-height:43px;list-style:none}
+.synRows summary::-webkit-details-marker{display:none}
+.synRows summary>span{flex:1;font-weight:580}
+.synRows summary>b{flex:none;text-align:center;border-radius:8px;width:23px;line-height:23px;background:var(--syn-tint);font-size:12px}
+.synRows summary small,.synLabel small,#studio .synRows summary small,#studio .synLabel small{color:var(--syn-muted);font-size:12px;font-weight:490}
+.synRows summary svg{flex:none;color:var(--syn-muted)}
+.synRows details>div{padding:0 14px 12px 44px;font-size:14px;line-height:1.64}
+.synRows [data-tone=yes] summary :is(b,small),#studio .synRows [data-tone=yes] summary small{color:var(--syn-pass)}
+.synRows [data-tone=no] summary :is(b,small),#studio .synRows [data-tone=no] summary small{color:var(--syn-miss)}
+.synCheck{border-radius:16px;border:1px solid var(--syn-line);background:var(--syn-tint);padding:14px}
+.synCheck .synLabel small{margin-left:auto}
+.synTest{margin:8px 0 12px;font-size:16px;line-height:1.5}
+.synPicks{display:flex;gap:7px;flex-wrap:wrap}
+.synPicks button,#studio .synPicks button{display:inline-flex;align-items:center;gap:8px;min-width:0;max-width:100%;font-size:14px;background:var(--syn-card);color:var(--syn-main);font-weight:530;border:1px solid var(--syn-line);border-radius:12px;padding:8px 12px;text-align:left}
+.synPicks button b{font-size:12px;color:var(--syn-muted)}
+.synPicks button:hover:not(:disabled),#studio .synPicks button:hover:not(:disabled){color:var(--syn-accent);border-color:currentColor}
+.synPicks button[data-tone=yes],#studio .synPicks button[data-tone=yes]{color:var(--syn-pass);border-color:currentColor;opacity:1}
+.synPicks button[data-tone=no],#studio .synPicks button[data-tone=no]{color:var(--syn-miss);border-color:currentColor;opacity:1}
+.synVerdict{margin-top:12px}
+.syntaxUI .synVerdict button,#studio .syntaxUI .synVerdict button{display:flex;margin-top:8px;background:var(--syn-card)}
+@media(max-width:550px){.synRows details>div{padding-left:14px}.synPicks{display:grid}.synPicks button,#studio .synPicks button{justify-content:flex-start;min-height:41px}.synCheck{padding:12px}}

@@ -1,0 +1,1341 @@
+{
+  "a": {
+    "lemma": "a",
+    "cn": "art. 一个；一",
+    "ipa": "ə"
+  },
+  "about": {
+    "lemma": "about",
+    "cn": "prep. 关于；adv. 大约",
+    "ipa": "əˈbaʊt"
+  },
+  "after": {
+    "lemma": "after",
+    "cn": "prep., conj. 在……之后",
+    "ipa": "ˈæftər"
+  },
+  "all": {
+    "lemma": "all",
+    "cn": "det. 全部的；pron. 所有人或事物",
+    "ipa": "ɔːl"
+  },
+  "am": {
+    "lemma": "be",
+    "cn": "v. 是；处于",
+    "ipa": "æm",
+    "form": "第一人称单数现在式"
+  },
+  "an": {
+    "lemma": "an",
+    "cn": "art. 一个，接元音音素开头的词",
+    "ipa": "ən"
+  },
+  "and": {
+    "lemma": "and",
+    "cn": "conj. 和；并且",
+    "ipa": "ænd"
+  },
+  "another": {
+    "lemma": "another",
+    "cn": "det., pron. 另一个",
+    "ipa": "əˈnʌðər"
+  },
+  "are": {
+    "lemma": "be",
+    "cn": "v. 是；助动词，用于进行时等",
+    "ipa": "ɑːr",
+    "form": "第二人称及复数现在式"
+  },
+  "arrive": {
+    "lemma": "arrive",
+    "cn": "v. 到达；送到",
+    "ipa": "əˈraɪv"
+  },
+  "arrived": {
+    "lemma": "arrive",
+    "cn": "v. 到达",
+    "ipa": "əˈraɪvd",
+    "form": "过去式或过去分词"
+  },
+  "asking": {
+    "lemma": "ask",
+    "cn": "v. 提问；请求",
+    "ipa": "ˈæskɪŋ",
+    "form": "现在分词或动名词"
+  },
+  "at": {
+    "lemma": "at",
+    "cn": "prep. 在；向，look at 指看",
+    "ipa": "æt"
+  },
+  "attracted": {
+    "lemma": "attract",
+    "cn": "v. 吸引",
+    "ipa": "əˈtræktɪd",
+    "form": "过去式或过去分词"
+  },
+  "because": {
+    "lemma": "because",
+    "cn": "conj. 因为",
+    "ipa": "bɪˈkɔːz"
+  },
+  "began": {
+    "lemma": "begin",
+    "cn": "v. 开始",
+    "ipa": "bɪˈɡæn",
+    "form": "过去式"
+  },
+  "bike": {
+    "lemma": "bike",
+    "cn": "n. 自行车",
+    "ipa": "baɪk"
+  },
+  "book": {
+    "lemma": "book",
+    "cn": "n. 书；v. 预订",
+    "ipa": "bʊk"
+  },
+  "books": {
+    "lemma": "book",
+    "cn": "n. 书籍",
+    "ipa": "bʊks",
+    "form": "复数"
+  },
+  "both": {
+    "lemma": "both",
+    "cn": "det., pron. 两个都",
+    "ipa": "boʊθ"
+  },
+  "box": {
+    "lemma": "box",
+    "cn": "n. 盒子；箱子",
+    "ipa": "bɑːks"
+  },
+  "bus": {
+    "lemma": "bus",
+    "cn": "n. 公共汽车",
+    "ipa": "bʌs"
+  },
+  "but": {
+    "lemma": "but",
+    "cn": "conj. 但是；然而",
+    "ipa": "bʌt"
+  },
+  "by": {
+    "lemma": "by",
+    "cn": "prep. 在……旁边；不迟于；到……时",
+    "ipa": "baɪ"
+  },
+  "cafe": {
+    "lemma": "cafe",
+    "cn": "n. 咖啡馆",
+    "ipa": "kæˈfeɪ"
+  },
+  "called": {
+    "lemma": "call",
+    "cn": "v. 打电话；称呼",
+    "ipa": "kɔːld",
+    "form": "过去式或过去分词"
+  },
+  "campus": {
+    "lemma": "campus",
+    "cn": "n. 校园",
+    "ipa": "ˈkæmpəs"
+  },
+  "can": {
+    "lemma": "can",
+    "cn": "情态动词 能；可以",
+    "ipa": "kæn"
+  },
+  "carry": {
+    "lemma": "carry",
+    "cn": "v. 搬运；携带",
+    "ipa": "ˈkæri"
+  },
+  "cart": {
+    "lemma": "cart",
+    "cn": "n. 手推车",
+    "ipa": "kɑːrt"
+  },
+  "catch": {
+    "lemma": "catch",
+    "cn": "v. 赶上；接住",
+    "ipa": "kætʃ"
+  },
+  "caught": {
+    "lemma": "catch",
+    "cn": "v. 赶上；接住",
+    "ipa": "kɔːt",
+    "form": "过去式或过去分词"
+  },
+  "chair": {
+    "lemma": "chair",
+    "cn": "n. 椅子",
+    "ipa": "tʃer"
+  },
+  "changed": {
+    "lemma": "change",
+    "cn": "v. 改变；变化",
+    "ipa": "tʃeɪndʒd",
+    "form": "过去式或过去分词"
+  },
+  "choose": {
+    "lemma": "choose",
+    "cn": "v. 选择；挑选",
+    "ipa": "tʃuːz"
+  },
+  "classroom": {
+    "lemma": "classroom",
+    "cn": "n. 教室",
+    "ipa": "ˈklæsruːm"
+  },
+  "clearly": {
+    "lemma": "clearly",
+    "cn": "adv. 清楚地",
+    "ipa": "ˈklɪrli"
+  },
+  "closed": {
+    "lemma": "close",
+    "cn": "adj. 不营业的；关闭的",
+    "ipa": "kloʊzd",
+    "form": "过去分词作形容词"
+  },
+  "closer": {
+    "lemma": "close",
+    "cn": "adv., adj. 更近（的）",
+    "ipa": "ˈkloʊsər",
+    "form": "比较级"
+  },
+  "coming": {
+    "lemma": "come",
+    "cn": "v. 来，到达，come in 指进来、收到",
+    "ipa": "ˈkʌmɪŋ",
+    "form": "现在分词或动名词"
+  },
+  "could": {
+    "lemma": "can",
+    "cn": "情态动词 能；可以；也用于委婉请求",
+    "ipa": "kʊd",
+    "form": "过去式或委婉语气"
+  },
+  "day": {
+    "lemma": "day",
+    "cn": "n. 天；白天",
+    "ipa": "deɪ"
+  },
+  "depends": {
+    "lemma": "depend",
+    "cn": "v. 取决于，常与 on 连用",
+    "ipa": "dɪˈpendz",
+    "form": "第三人称单数"
+  },
+  "describe": {
+    "lemma": "describe",
+    "cn": "v. 描述",
+    "ipa": "dɪˈskraɪb"
+  },
+  "desk": {
+    "lemma": "desk",
+    "cn": "n. 书桌；办公桌",
+    "ipa": "desk"
+  },
+  "did": {
+    "lemma": "do",
+    "cn": "助动词 用于过去时疑问、强调或倒装；v. 做",
+    "ipa": "dɪd",
+    "form": "过去式"
+  },
+  "do": {
+    "lemma": "do",
+    "cn": "助动词 用于疑问、否定等；v. 做",
+    "ipa": "duː"
+  },
+  "does": {
+    "lemma": "do",
+    "cn": "助动词 用于疑问、否定等；v. 做",
+    "ipa": "dʌz",
+    "form": "第三人称单数"
+  },
+  "door": {
+    "lemma": "door",
+    "cn": "n. 门",
+    "ipa": "dɔːr"
+  },
+  "early": {
+    "lemma": "early",
+    "cn": "adv. 提早；adj. 早的",
+    "ipa": "ˈɜːrli"
+  },
+  "empty": {
+    "lemma": "empty",
+    "cn": "adj. 空的；无人的",
+    "ipa": "ˈempti"
+  },
+  "english": {
+    "lemma": "English",
+    "cn": "n. 英语；adj. 英语的",
+    "ipa": "ˈɪŋɡlɪʃ"
+  },
+  "evening": {
+    "lemma": "evening",
+    "cn": "n. 晚上；傍晚",
+    "ipa": "ˈiːvnɪŋ"
+  },
+  "every": {
+    "lemma": "every",
+    "cn": "det. 每一个；每逢",
+    "ipa": "ˈevri"
+  },
+  "everyone": {
+    "lemma": "everyone",
+    "cn": "pron. 每个人",
+    "ipa": "ˈevriwʌn"
+  },
+  "explain": {
+    "lemma": "explain",
+    "cn": "v. 解释；说明",
+    "ipa": "ɪkˈspleɪn"
+  },
+  "explained": {
+    "lemma": "explain",
+    "cn": "v. 解释；说明",
+    "ipa": "ɪkˈspleɪnd",
+    "form": "过去式或过去分词"
+  },
+  "far": {
+    "lemma": "far",
+    "cn": "adv. 远；far from 指离……远",
+    "ipa": "fɑːr"
+  },
+  "few": {
+    "lemma": "few",
+    "cn": "det., pron. 很少；几乎没有",
+    "ipa": "fjuː"
+  },
+  "find": {
+    "lemma": "find",
+    "cn": "v. 找到；发现",
+    "ipa": "faɪnd"
+  },
+  "first": {
+    "lemma": "first",
+    "cn": "adj. 第一的；adv. 起初，at first 指最初",
+    "ipa": "fɜːrst"
+  },
+  "for": {
+    "lemma": "for",
+    "cn": "prep. 为了；对于",
+    "ipa": "fɔːr"
+  },
+  "found": {
+    "lemma": "find",
+    "cn": "v. 找到；发现",
+    "ipa": "faʊnd",
+    "form": "过去式或过去分词"
+  },
+  "free": {
+    "lemma": "free",
+    "cn": "adj. 空闲的；免费的",
+    "ipa": "friː"
+  },
+  "friday": {
+    "lemma": "Friday",
+    "cn": "n. 星期五",
+    "ipa": "ˈfraɪdeɪ"
+  },
+  "from": {
+    "lemma": "from",
+    "cn": "prep. 从；离",
+    "ipa": "frʌm"
+  },
+  "full": {
+    "lemma": "full",
+    "cn": "adj. 满的，be full of 指装满",
+    "ipa": "fʊl"
+  },
+  "gave": {
+    "lemma": "give",
+    "cn": "v. 给；提供",
+    "ipa": "ɡeɪv",
+    "form": "过去式"
+  },
+  "getting": {
+    "lemma": "get",
+    "cn": "v. 得到；收到",
+    "ipa": "ˈɡetɪŋ",
+    "form": "现在分词或动名词"
+  },
+  "gone": {
+    "lemma": "go",
+    "cn": "adj. 不见了的；已离开的",
+    "ipa": "ɡɔːn",
+    "form": "过去分词作形容词"
+  },
+  "group": {
+    "lemma": "group",
+    "cn": "n. 小组；群体",
+    "ipa": "ɡruːp"
+  },
+  "had": {
+    "lemma": "have",
+    "cn": "v. 有；助动词 构成过去完成时",
+    "ipa": "hæd",
+    "form": "过去式或过去分词"
+  },
+  "has": {
+    "lemma": "have",
+    "cn": "v. 有；助动词 构成现在完成时",
+    "ipa": "hæz",
+    "form": "第三人称单数"
+  },
+  "have": {
+    "lemma": "have",
+    "cn": "v. 有；助动词 构成完成时",
+    "ipa": "hæv"
+  },
+  "hearing": {
+    "lemma": "hear",
+    "cn": "v. 听到",
+    "ipa": "ˈhɪrɪŋ",
+    "form": "现在分词或动名词"
+  },
+  "held": {
+    "lemma": "hold",
+    "cn": "v. 容纳；放有",
+    "ipa": "held",
+    "form": "过去式或过去分词"
+  },
+  "helped": {
+    "lemma": "help",
+    "cn": "v. 帮助；有助于",
+    "ipa": "helpt",
+    "form": "过去式或过去分词"
+  },
+  "home": {
+    "lemma": "home",
+    "cn": "adv. 回家；n. 家",
+    "ipa": "hoʊm"
+  },
+  "hour": {
+    "lemma": "hour",
+    "cn": "n. 小时",
+    "ipa": "aʊər"
+  },
+  "how": {
+    "lemma": "how",
+    "cn": "adv. 怎样；如何",
+    "ipa": "haʊ"
+  },
+  "i": {
+    "lemma": "I",
+    "cn": "pron. 我",
+    "ipa": "aɪ"
+  },
+  "if": {
+    "lemma": "if",
+    "cn": "conj. 如果；是否",
+    "ipa": "ɪf"
+  },
+  "in": {
+    "lemma": "in",
+    "cn": "prep. 在……里面；在……期间；adv. 进来",
+    "ipa": "ɪn"
+  },
+  "inside": {
+    "lemma": "inside",
+    "cn": "prep., adv. 在……里面；在里面",
+    "ipa": "ɪnˈsaɪd"
+  },
+  "is": {
+    "lemma": "be",
+    "cn": "v. 是；处于",
+    "ipa": "ɪz",
+    "form": "第三人称单数现在式"
+  },
+  "it": {
+    "lemma": "it",
+    "cn": "pron. 它；这件事",
+    "ipa": "ɪt"
+  },
+  "join": {
+    "lemma": "join",
+    "cn": "v. 参加；加入",
+    "ipa": "dʒɔɪn"
+  },
+  "joined": {
+    "lemma": "join",
+    "cn": "v. 参加；加入",
+    "ipa": "dʒɔɪnd",
+    "form": "过去式或过去分词"
+  },
+  "key": {
+    "lemma": "key",
+    "cn": "n. 钥匙；关键",
+    "ipa": "kiː"
+  },
+  "know": {
+    "lemma": "know",
+    "cn": "v. 知道；了解",
+    "ipa": "noʊ"
+  },
+  "lab": {
+    "lemma": "lab",
+    "cn": "n. 实验室",
+    "ipa": "læb"
+  },
+  "last": {
+    "lemma": "last",
+    "cn": "adj. 上一个的；最后的",
+    "ipa": "læst"
+  },
+  "late": {
+    "lemma": "late",
+    "cn": "adv. 晚；adj. 迟到的",
+    "ipa": "leɪt"
+  },
+  "later": {
+    "lemma": "late",
+    "cn": "adv. 后来；稍后",
+    "ipa": "ˈleɪtər",
+    "form": "比较级形式"
+  },
+  "leader": {
+    "lemma": "leader",
+    "cn": "n. 组长；负责人",
+    "ipa": "ˈliːdər"
+  },
+  "leave": {
+    "lemma": "leave",
+    "cn": "v. 留下；离开；发车",
+    "ipa": "liːv"
+  },
+  "leaves": {
+    "lemma": "leave",
+    "cn": "v. 离开；发车",
+    "ipa": "liːvz",
+    "form": "第三人称单数"
+  },
+  "leaving": {
+    "lemma": "leave",
+    "cn": "v. 离开；发车",
+    "ipa": "ˈliːvɪŋ",
+    "form": "现在分词或动名词"
+  },
+  "left": {
+    "lemma": "leave",
+    "cn": "v. 留下；离开",
+    "ipa": "left",
+    "form": "过去式或过去分词"
+  },
+  "library": {
+    "lemma": "library",
+    "cn": "n. 图书馆",
+    "ipa": "ˈlaɪbreri"
+  },
+  "like": {
+    "lemma": "like",
+    "cn": "v. 喜欢；prep. 像……一样，be like 指是什么样的",
+    "ipa": "laɪk"
+  },
+  "list": {
+    "lemma": "list",
+    "cn": "n. 清单；列表",
+    "ipa": "lɪst"
+  },
+  "live": {
+    "lemma": "live",
+    "cn": "v. 居住；生活",
+    "ipa": "lɪv"
+  },
+  "lived": {
+    "lemma": "live",
+    "cn": "v. 居住；生活",
+    "ipa": "lɪvd",
+    "form": "过去式或过去分词"
+  },
+  "living": {
+    "lemma": "live",
+    "cn": "v. 居住；生活",
+    "ipa": "ˈlɪvɪŋ",
+    "form": "现在分词或动名词"
+  },
+  "longer": {
+    "lemma": "long",
+    "cn": "adj. 更长的",
+    "ipa": "ˈlɔːŋɡər",
+    "form": "比较级"
+  },
+  "look": {
+    "lemma": "look",
+    "cn": "v. 看，常与 at 连用",
+    "ipa": "lʊk"
+  },
+  "lost": {
+    "lemma": "lose",
+    "cn": "v. 丢失；遗失",
+    "ipa": "lɔːst",
+    "form": "过去式或过去分词"
+  },
+  "march": {
+    "lemma": "March",
+    "cn": "n. 三月",
+    "ipa": "mɑːrtʃ"
+  },
+  "me": {
+    "lemma": "I",
+    "cn": "pron. 我",
+    "ipa": "miː",
+    "form": "宾格"
+  },
+  "meet": {
+    "lemma": "meet",
+    "cn": "v. 见面；碰头",
+    "ipa": "miːt"
+  },
+  "meeting": {
+    "lemma": "meet",
+    "cn": "v. 见面；认识",
+    "ipa": "ˈmiːtɪŋ",
+    "form": "现在分词或动名词"
+  },
+  "meets": {
+    "lemma": "meet",
+    "cn": "v. 见面；聚会",
+    "ipa": "miːts",
+    "form": "第三人称单数"
+  },
+  "mention": {
+    "lemma": "mention",
+    "cn": "v. 提及",
+    "ipa": "ˈmenʃən"
+  },
+  "met": {
+    "lemma": "meet",
+    "cn": "v. 见面；碰头；认识",
+    "ipa": "met",
+    "form": "过去式或过去分词"
+  },
+  "missed": {
+    "lemma": "miss",
+    "cn": "v. 错过；漏听",
+    "ipa": "mɪst",
+    "form": "过去式或过去分词"
+  },
+  "missing": {
+    "lemma": "missing",
+    "cn": "adj. 丢失的；找不到的",
+    "ipa": "ˈmɪsɪŋ"
+  },
+  "monday": {
+    "lemma": "Monday",
+    "cn": "n. 星期一",
+    "ipa": "ˈmʌndeɪ"
+  },
+  "more": {
+    "lemma": "more",
+    "cn": "det., adv. 更多；更加",
+    "ipa": "mɔːr"
+  },
+  "mornings": {
+    "lemma": "morning",
+    "cn": "n. 早晨；上午",
+    "ipa": "ˈmɔːrnɪŋz",
+    "form": "复数"
+  },
+  "most": {
+    "lemma": "most",
+    "cn": "adv. 最；det. 大多数",
+    "ipa": "moʊst"
+  },
+  "mostly": {
+    "lemma": "mostly",
+    "cn": "adv. 主要地；大部分",
+    "ipa": "ˈmoʊstli"
+  },
+  "moved": {
+    "lemma": "move",
+    "cn": "v. 搬动；移动",
+    "ipa": "muːvd",
+    "form": "过去式或过去分词"
+  },
+  "my": {
+    "lemma": "I",
+    "cn": "det. 我的",
+    "ipa": "maɪ",
+    "form": "形容词性物主代词"
+  },
+  "needed": {
+    "lemma": "need",
+    "cn": "v. 需要",
+    "ipa": "ˈniːdɪd",
+    "form": "过去式或过去分词"
+  },
+  "needs": {
+    "lemma": "need",
+    "cn": "v. 需要",
+    "ipa": "niːdz",
+    "form": "第三人称单数"
+  },
+  "new": {
+    "lemma": "new",
+    "cn": "adj. 新的",
+    "ipa": "nuː"
+  },
+  "night": {
+    "lemma": "night",
+    "cn": "n. 晚上；夜晚",
+    "ipa": "naɪt"
+  },
+  "no": {
+    "lemma": "no",
+    "cn": "det. 没有；一点也没有",
+    "ipa": "noʊ"
+  },
+  "noisy": {
+    "lemma": "noisy",
+    "cn": "adj. 嘈杂的",
+    "ipa": "ˈnɔɪzi"
+  },
+  "not": {
+    "lemma": "not",
+    "cn": "adv. 不；没有",
+    "ipa": "nɑːt"
+  },
+  "note": {
+    "lemma": "note",
+    "cn": "n. 字条；笔记",
+    "ipa": "noʊt"
+  },
+  "notes": {
+    "lemma": "note",
+    "cn": "n. 字条；笔记",
+    "ipa": "noʊts",
+    "form": "复数"
+  },
+  "nothing": {
+    "lemma": "nothing",
+    "cn": "pron. 没有什么；没有一件事",
+    "ipa": "ˈnʌθɪŋ"
+  },
+  "novel": {
+    "lemma": "novel",
+    "cn": "n. 小说",
+    "ipa": "ˈnɑːvəl"
+  },
+  "novels": {
+    "lemma": "novel",
+    "cn": "n. 小说",
+    "ipa": "ˈnɑːvəlz",
+    "form": "复数"
+  },
+  "now": {
+    "lemma": "now",
+    "cn": "adv. 现在；如今",
+    "ipa": "naʊ"
+  },
+  "of": {
+    "lemma": "of",
+    "cn": "prep. ……的；表示所属、内容等",
+    "ipa": "əv"
+  },
+  "often": {
+    "lemma": "often",
+    "cn": "adv. 经常",
+    "ipa": "ˈɔːfən"
+  },
+  "old": {
+    "lemma": "old",
+    "cn": "adj. 旧的；年老的",
+    "ipa": "oʊld"
+  },
+  "on": {
+    "lemma": "on",
+    "cn": "prep. 在……上；在某一天；依靠",
+    "ipa": "ɑːn"
+  },
+  "one": {
+    "lemma": "one",
+    "cn": "num. 一；pron. 一个，代替前文同类事物",
+    "ipa": "wʌn"
+  },
+  "only": {
+    "lemma": "only",
+    "cn": "adv. 只有；仅仅",
+    "ipa": "ˈoʊnli"
+  },
+  "open": {
+    "lemma": "open",
+    "cn": "adj. 开放的；营业的；v. 打开",
+    "ipa": "ˈoʊpən"
+  },
+  "opened": {
+    "lemma": "open",
+    "cn": "v. 打开",
+    "ipa": "ˈoʊpənd",
+    "form": "过去式或过去分词"
+  },
+  "or": {
+    "lemma": "or",
+    "cn": "conj. 或者；还是",
+    "ipa": "ɔːr"
+  },
+  "other": {
+    "lemma": "other",
+    "cn": "det., adj. 其他的",
+    "ipa": "ˈʌðər"
+  },
+  "our": {
+    "lemma": "we",
+    "cn": "det. 我们的",
+    "ipa": "aʊər",
+    "form": "形容词性物主代词"
+  },
+  "page": {
+    "lemma": "page",
+    "cn": "n. 页；页面",
+    "ipa": "peɪdʒ"
+  },
+  "people": {
+    "lemma": "person",
+    "cn": "n. 人们",
+    "ipa": "ˈpiːpəl",
+    "form": "复数"
+  },
+  "place": {
+    "lemma": "place",
+    "cn": "n. 地方；地点",
+    "ipa": "pleɪs"
+  },
+  "plan": {
+    "lemma": "plan",
+    "cn": "n. 计划；v. 打算",
+    "ipa": "plæn"
+  },
+  "practice": {
+    "lemma": "practice",
+    "cn": "v., n. 练习",
+    "ipa": "ˈpræktɪs"
+  },
+  "prepare": {
+    "lemma": "prepare",
+    "cn": "v. 准备",
+    "ipa": "prɪˈper"
+  },
+  "print": {
+    "lemma": "print",
+    "cn": "v. 打印；印刷",
+    "ipa": "prɪnt"
+  },
+  "printer": {
+    "lemma": "printer",
+    "cn": "n. 打印机",
+    "ipa": "ˈprɪntər"
+  },
+  "prize": {
+    "lemma": "prize",
+    "cn": "n. 奖；奖品",
+    "ipa": "praɪz"
+  },
+  "problem": {
+    "lemma": "problem",
+    "cn": "n. 问题；麻烦",
+    "ipa": "ˈprɑːbləm"
+  },
+  "put": {
+    "lemma": "put",
+    "cn": "v. 放置；设置",
+    "ipa": "pʊt",
+    "form": "原形、过去式及过去分词同形"
+  },
+  "question": {
+    "lemma": "question",
+    "cn": "n. 问题；提问",
+    "ipa": "ˈkwestʃən"
+  },
+  "questions": {
+    "lemma": "question",
+    "cn": "n. 问题；提问",
+    "ipa": "ˈkwestʃənz",
+    "form": "复数"
+  },
+  "quiet": {
+    "lemma": "quiet",
+    "cn": "adj. 安静的；少言的",
+    "ipa": "ˈkwaɪət"
+  },
+  "quieter": {
+    "lemma": "quiet",
+    "cn": "adj. 更安静的",
+    "ipa": "ˈkwaɪətər",
+    "form": "比较级"
+  },
+  "rainy": {
+    "lemma": "rainy",
+    "cn": "adj. 下雨的",
+    "ipa": "ˈreɪni"
+  },
+  "rarely": {
+    "lemma": "rarely",
+    "cn": "adv. 很少；难得",
+    "ipa": "ˈrerli"
+  },
+  "read": {
+    "lemma": "read",
+    "cn": "v. 阅读；读",
+    "ipa": "riːd"
+  },
+  "right": {
+    "lemma": "right",
+    "cn": "adj. 合适的；正确的",
+    "ipa": "raɪt"
+  },
+  "room": {
+    "lemma": "room",
+    "cn": "n. 房间；空间",
+    "ipa": "ruːm"
+  },
+  "said": {
+    "lemma": "say",
+    "cn": "v. 说；写着",
+    "ipa": "sed",
+    "form": "过去式或过去分词"
+  },
+  "same": {
+    "lemma": "same",
+    "cn": "adj. 相同的；同一个",
+    "ipa": "seɪm"
+  },
+  "saw": {
+    "lemma": "see",
+    "cn": "v. 看见",
+    "ipa": "sɔː",
+    "form": "过去式"
+  },
+  "see": {
+    "lemma": "see",
+    "cn": "v. 看见；明白",
+    "ipa": "siː"
+  },
+  "seen": {
+    "lemma": "see",
+    "cn": "v. 看见",
+    "ipa": "siːn",
+    "form": "过去分词"
+  },
+  "sell": {
+    "lemma": "sell",
+    "cn": "v. 卖；出售",
+    "ipa": "sel"
+  },
+  "sells": {
+    "lemma": "sell",
+    "cn": "v. 出售",
+    "ipa": "selz",
+    "form": "第三人称单数"
+  },
+  "sends": {
+    "lemma": "send",
+    "cn": "v. 发送；寄出",
+    "ipa": "sendz",
+    "form": "第三人称单数"
+  },
+  "she": {
+    "lemma": "she",
+    "cn": "pron. 她",
+    "ipa": "ʃiː"
+  },
+  "shelf": {
+    "lemma": "shelf",
+    "cn": "n. 架子；书架",
+    "ipa": "ʃelf"
+  },
+  "short": {
+    "lemma": "short",
+    "cn": "adj. 短的；简短的",
+    "ipa": "ʃɔːrt"
+  },
+  "shorter": {
+    "lemma": "short",
+    "cn": "adj. 更短的；更简短的",
+    "ipa": "ˈʃɔːrtər",
+    "form": "比较级"
+  },
+  "should": {
+    "lemma": "should",
+    "cn": "情态动词 应该",
+    "ipa": "ʃʊd"
+  },
+  "show": {
+    "lemma": "show",
+    "cn": "v. 表明；展示",
+    "ipa": "ʃoʊ"
+  },
+  "sides": {
+    "lemma": "side",
+    "cn": "n. 面；边",
+    "ipa": "saɪdz",
+    "form": "复数"
+  },
+  "six": {
+    "lemma": "six",
+    "cn": "num. 六",
+    "ipa": "sɪks"
+  },
+  "size": {
+    "lemma": "size",
+    "cn": "n. 尺寸；大小",
+    "ipa": "saɪz"
+  },
+  "small": {
+    "lemma": "small",
+    "cn": "adj. 小的",
+    "ipa": "smɔːl"
+  },
+  "so": {
+    "lemma": "so",
+    "cn": "conj. 所以；因此",
+    "ipa": "soʊ"
+  },
+  "some": {
+    "lemma": "some",
+    "cn": "det., pron. 一些；有些",
+    "ipa": "sʌm"
+  },
+  "something": {
+    "lemma": "something",
+    "cn": "pron. 某物；某件事",
+    "ipa": "ˈsʌmθɪŋ"
+  },
+  "soon": {
+    "lemma": "soon",
+    "cn": "adv. 很快；不久",
+    "ipa": "suːn"
+  },
+  "speak": {
+    "lemma": "speak",
+    "cn": "v. 说话；发言",
+    "ipa": "spiːk"
+  },
+  "spoke": {
+    "lemma": "speak",
+    "cn": "v. 说话；发言",
+    "ipa": "spoʊk",
+    "form": "过去式"
+  },
+  "stand": {
+    "lemma": "stand",
+    "cn": "v. 位于；站立",
+    "ipa": "stænd"
+  },
+  "start": {
+    "lemma": "start",
+    "cn": "n. 开头；v. 开始",
+    "ipa": "stɑːrt"
+  },
+  "stay": {
+    "lemma": "stay",
+    "cn": "v. 保持；停留",
+    "ipa": "steɪ"
+  },
+  "still": {
+    "lemma": "still",
+    "cn": "adv. 仍然",
+    "ipa": "stɪl"
+  },
+  "stopped": {
+    "lemma": "stop",
+    "cn": "v. 停下；停止",
+    "ipa": "stɑːpt",
+    "form": "过去式或过去分词"
+  },
+  "student": {
+    "lemma": "student",
+    "cn": "n. 学生",
+    "ipa": "ˈstuːdənt"
+  },
+  "students": {
+    "lemma": "student",
+    "cn": "n. 学生",
+    "ipa": "ˈstuːdənts",
+    "form": "复数"
+  },
+  "suggest": {
+    "lemma": "suggest",
+    "cn": "v. 暗示；表明；建议",
+    "ipa": "səˈdʒest"
+  },
+  "table": {
+    "lemma": "table",
+    "cn": "n. 桌子",
+    "ipa": "ˈteɪbəl"
+  },
+  "take": {
+    "lemma": "take",
+    "cn": "v. 拿；带走，take turns 指轮流",
+    "ipa": "teɪk"
+  },
+  "talk": {
+    "lemma": "talk",
+    "cn": "n. 交谈；v. 讨论；说话",
+    "ipa": "tɔːk"
+  },
+  "talked": {
+    "lemma": "talk",
+    "cn": "v. 交谈；讨论",
+    "ipa": "tɔːkt",
+    "form": "过去式或过去分词"
+  },
+  "team": {
+    "lemma": "team",
+    "cn": "n. 团队；队伍",
+    "ipa": "tiːm"
+  },
+  "tell": {
+    "lemma": "tell",
+    "cn": "v. 告诉；讲述",
+    "ipa": "tel"
+  },
+  "textbooks": {
+    "lemma": "textbook",
+    "cn": "n. 教材；课本",
+    "ipa": "ˈtekstbʊks",
+    "form": "复数"
+  },
+  "that": {
+    "lemma": "that",
+    "cn": "conj. 引出从句；pron. 那，或代指先行词",
+    "ipa": "ðæt"
+  },
+  "the": {
+    "lemma": "the",
+    "cn": "art. 定冠词，特指前面提过或双方已知的事物",
+    "ipa": "ðə"
+  },
+  "their": {
+    "lemma": "they",
+    "cn": "det. 他们的；她们的",
+    "ipa": "ðer",
+    "form": "形容词性物主代词"
+  },
+  "them": {
+    "lemma": "they",
+    "cn": "pron. 他们；她们；它们",
+    "ipa": "ðem",
+    "form": "宾格"
+  },
+  "then": {
+    "lemma": "then",
+    "cn": "adv. 那时；然后",
+    "ipa": "ðen"
+  },
+  "there": {
+    "lemma": "there",
+    "cn": "adv. 在那里；到那里",
+    "ipa": "ðer"
+  },
+  "they": {
+    "lemma": "they",
+    "cn": "pron. 他们；她们；它们",
+    "ipa": "ðeɪ"
+  },
+  "think": {
+    "lemma": "think",
+    "cn": "v. 认为；思考",
+    "ipa": "θɪŋk"
+  },
+  "this": {
+    "lemma": "this",
+    "cn": "pron., det. 这；这个",
+    "ipa": "ðɪs"
+  },
+  "thought": {
+    "lemma": "think",
+    "cn": "v. 以为；认为",
+    "ipa": "θɔːt",
+    "form": "过去式或过去分词"
+  },
+  "time": {
+    "lemma": "time",
+    "cn": "n. 时间，on time 指准时",
+    "ipa": "taɪm"
+  },
+  "to": {
+    "lemma": "to",
+    "cn": "prep. 到；向；也用于动词原形前构成不定式",
+    "ipa": "tuː"
+  },
+  "today": {
+    "lemma": "today",
+    "cn": "adv., n. 今天",
+    "ipa": "təˈdeɪ"
+  },
+  "too": {
+    "lemma": "too",
+    "cn": "adv. 太；也",
+    "ipa": "tuː"
+  },
+  "took": {
+    "lemma": "take",
+    "cn": "v. 拿；带走，took turns 指轮流",
+    "ipa": "tʊk",
+    "form": "过去式"
+  },
+  "tuesday": {
+    "lemma": "Tuesday",
+    "cn": "n. 星期二",
+    "ipa": "ˈtuːzdeɪ"
+  },
+  "turns": {
+    "lemma": "turn",
+    "cn": "n. 轮到的机会，take turns 指轮流",
+    "ipa": "tɜːrnz",
+    "form": "复数"
+  },
+  "two": {
+    "lemma": "two",
+    "cn": "num. 二；两个",
+    "ipa": "tuː"
+  },
+  "under": {
+    "lemma": "under",
+    "cn": "prep. 在……下面",
+    "ipa": "ˈʌndər"
+  },
+  "understand": {
+    "lemma": "understand",
+    "cn": "v. 明白；理解",
+    "ipa": "ˌʌndərˈstænd"
+  },
+  "understood": {
+    "lemma": "understand",
+    "cn": "v. 明白；理解",
+    "ipa": "ˌʌndərˈstʊd",
+    "form": "过去式或过去分词"
+  },
+  "visitors": {
+    "lemma": "visitor",
+    "cn": "n. 访客；来访者",
+    "ipa": "ˈvɪzɪtərz",
+    "form": "复数"
+  },
+  "walked": {
+    "lemma": "walk",
+    "cn": "v. 步行；走路",
+    "ipa": "wɔːkt",
+    "form": "过去式或过去分词"
+  },
+  "was": {
+    "lemma": "be",
+    "cn": "v. 是；处于",
+    "ipa": "wʌz",
+    "form": "第一、三人称单数过去式"
+  },
+  "we": {
+    "lemma": "we",
+    "cn": "pron. 我们",
+    "ipa": "wiː"
+  },
+  "what": {
+    "lemma": "what",
+    "cn": "pron. 什么；所……的事物",
+    "ipa": "wʌt"
+  },
+  "when": {
+    "lemma": "when",
+    "cn": "adv. 什么时候；conj. 当……时",
+    "ipa": "wen"
+  },
+  "where": {
+    "lemma": "where",
+    "cn": "adv. 在哪里；引出表示地点的从句",
+    "ipa": "wer"
+  },
+  "whether": {
+    "lemma": "whether",
+    "cn": "conj. 是否；不管",
+    "ipa": "ˈweðər"
+  },
+  "which": {
+    "lemma": "which",
+    "cn": "pron., det. 哪个；也可引出指物的定语从句",
+    "ipa": "wɪtʃ"
+  },
+  "who": {
+    "lemma": "who",
+    "cn": "pron. 谁；引出指人的定语从句",
+    "ipa": "huː"
+  },
+  "whom": {
+    "lemma": "who",
+    "cn": "pron. 谁，作动词或介词的宾语",
+    "ipa": "huːm",
+    "form": "宾格"
+  },
+  "whose": {
+    "lemma": "whose",
+    "cn": "det., pron. 谁的；表示所属关系",
+    "ipa": "huːz"
+  },
+  "why": {
+    "lemma": "why",
+    "cn": "adv. 为什么；……的原因",
+    "ipa": "waɪ"
+  },
+  "will": {
+    "lemma": "will",
+    "cn": "情态动词 将要；愿意",
+    "ipa": "wɪl"
+  },
+  "winter": {
+    "lemma": "winter",
+    "cn": "n. 冬天",
+    "ipa": "ˈwɪntər"
+  },
+  "wish": {
+    "lemma": "wish",
+    "cn": "v. 希望；但愿",
+    "ipa": "wɪʃ"
+  },
+  "with": {
+    "lemma": "with",
+    "cn": "prep. 和；带有；关于",
+    "ipa": "wɪð"
+  },
+  "won": {
+    "lemma": "win",
+    "cn": "v. 获得；赢得",
+    "ipa": "wʌn",
+    "form": "过去式或过去分词"
+  },
+  "words": {
+    "lemma": "word",
+    "cn": "n. 词语；措辞",
+    "ipa": "wɜːrdz",
+    "form": "复数"
+  },
+  "would": {
+    "lemma": "would",
+    "cn": "情态动词 会；用于假设或委婉表达",
+    "ipa": "wʊd"
+  },
+  "write": {
+    "lemma": "write",
+    "cn": "v. 写；书写",
+    "ipa": "raɪt"
+  },
+  "writer": {
+    "lemma": "writer",
+    "cn": "n. 作者；作家",
+    "ipa": "ˈraɪtər"
+  },
+  "yesterday": {
+    "lemma": "yesterday",
+    "cn": "adv., n. 昨天",
+    "ipa": "ˈjestərdeɪ"
+  },
+  "you": {
+    "lemma": "you",
+    "cn": "pron. 你；你们",
+    "ipa": "juː"
+  }
+}

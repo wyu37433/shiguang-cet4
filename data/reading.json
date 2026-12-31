@@ -1,0 +1,54 @@
+[
+  {
+    "id": "demo-r1",
+    "title": "A Shelf by the Door",
+    "text": [
+      "Last winter, our campus library put a small shelf by the door. Students could leave a book there and take another one home. At first, the shelf was full of old textbooks. Few people stopped to look at them.",
+      "In March, a student left a short note inside a novel. It said, “Read the first page on a rainy day.” By Friday, the novel was gone. Soon other students began to leave notes in their books. The shelf is still the same size, but now the library needs a cart to carry all the books that arrive on Monday mornings."
+    ],
+    "items": [
+      {
+        "id": "demo-r1-1",
+        "stem": "What was the shelf like at first?",
+        "options": {"A":"It held mostly new novels.","B":"It attracted few visitors.","C":"It was too small for the books.","D":"It was inside a classroom."},
+        "answer": "B",
+        "paragraph": 1,
+        "why": "第一段说很少有人停下来看。书架上放满旧教材，并不能推出书架小到放不下书。后来才出现小说和运书的推车。"
+      },
+      {
+        "id": "demo-r1-2",
+        "stem": "Why does the writer mention a cart?",
+        "options": {"A":"To show that students moved the shelf.","B":"To explain how the library sells books.","C":"To suggest that more books are coming in.","D":"To describe a problem with the door."},
+        "answer": "C",
+        "paragraph": 2,
+        "why": "第二段先说书架大小没变，接着说现在得用推车运来书。推车承担的是运书任务，可见收到的书多了。"
+      }
+    ]
+  },
+  {
+    "id": "demo-r2",
+    "title": "The Quiet Table",
+    "text": [
+      "Every Tuesday, six students met in a cafe to practice English. They took turns asking questions, but two students rarely spoke. The group leader thought they needed more time to find the right words. She gave everyone a list of questions a day early. Nothing changed.",
+      "One evening the cafe was closed, so the group met in an empty classroom. Both quiet students joined the talk. Later they explained that they often missed the start of a question in the noisy cafe. The group now meets in the classroom. The leader still sends the questions early because some students like to prepare."
+    ],
+    "items": [
+      {
+        "id": "demo-r2-1",
+        "stem": "What did the leader first think the two students needed?",
+        "options": {"A":"A quieter place to meet.","B":"A longer list of questions.","C":"More turns to speak.","D":"More time to choose their words."},
+        "answer": "D",
+        "paragraph": 1,
+        "why": "题目问组长最初的判断。她以为两人需要时间组织语言。环境太吵是后来从学生口中得知的原因。"
+      },
+      {
+        "id": "demo-r2-2",
+        "stem": "What helped the two students join the talk?",
+        "options": {"A":"Hearing the questions clearly.","B":"Getting the questions a day early.","C":"Meeting a new leader.","D":"Asking shorter questions."},
+        "answer": "A",
+        "paragraph": 2,
+        "why": "在咖啡馆里，两人经常漏听问题的开头。换到空教室后他们就开口了。提前发题的做法虽然保留了，第一段却说这样做后情况并未改变。"
+      }
+    ]
+  }
+]

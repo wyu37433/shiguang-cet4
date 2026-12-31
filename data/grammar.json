@@ -1,0 +1,227 @@
+[
+  {
+    "id": "demo-g1",
+    "board": "名词性从句",
+    "stem": "___ the team needs most is a quiet room.",
+    "options": {"A":"That","B":"When","C":"What","D":"Why"},
+    "answer": "C",
+    "lesson": {
+      "skill": "主语从句缺宾语",
+      "cue": "先找全句的系动词，再看它前面的 needs 后面还缺什么。",
+      "structure": "主句是「某样东西 is a quiet room」。把前半句还原成 the team needs something most，就能看到 needs 缺宾语。",
+      "rule": "What 既引出作主语的从句，又填上 needs 的宾语位置，表示「团队最需要的东西」。",
+      "options": {
+        "A": "That 只连接从句，不能给 needs 补宾语。",
+        "B": "When 表示时间。回答「什么时候」后，仍然不知道团队需要什么。",
+        "C": "What 指所需的事物，和后面的 a quiet room 对应。",
+        "D": "Why 表示原因，不能充当 needs 的宾语。"
+      },
+      "transfer": {
+        "stem": "___ I lost on the bus was my room key.",
+        "choices": ["Why","What","That"],
+        "answer": "B",
+        "why": "I lost 后面缺宾语。What 指丢失的东西，后半句才说明那是房间钥匙。"
+      }
+    }
+  },
+  {
+    "id": "demo-g2",
+    "board": "名词性从句",
+    "stem": "Our plan depends on ___ or not the library can stay open late.",
+    "options": {"A":"whether","B":"if","C":"what","D":"that"},
+    "answer": "A",
+    "lesson": {
+      "skill": "介词后的是否从句",
+      "cue": "留意空格前的介词，以及空格后紧挨着的两个词。",
+      "structure": "主干是 Our plan depends on ...。介词 on 后面要接一个表示「图书馆能否晚关门」的从句。",
+      "rule": "表示「是否」且后面紧接 or not 时，用 whether。这里整个从句还作介词 on 的宾语。",
+      "options": {
+        "A": "whether or not 可直接连用，表示两种可能。",
+        "B": "if 可以在一些动词后表示「是否」，但不能直接接 or not，也不适合这里的介词宾语位置。",
+        "C": "从句里主语、谓语和表语都齐全，没有留给 what 的名词位置。",
+        "D": "that 可以引出陈述内容，不能和 or not 连用来提出两种可能。"
+      },
+      "transfer": {
+        "stem": "We talked about ___ or not we should sell the old printer.",
+        "choices": ["whether","that","if"],
+        "answer": "A",
+        "why": "about 后是讨论的内容，空后紧跟 or not。用 whether 表示「是否应该卖掉旧打印机」。"
+      }
+    }
+  },
+  {
+    "id": "demo-g3",
+    "board": "名词性从句",
+    "stem": "Could you tell me ___?",
+    "options": {"A":"where is the lab","B":"where the lab is","C":"where does the lab stand","D":"where the lab"},
+    "answer": "B",
+    "lesson": {
+      "skill": "间接问句的语序",
+      "cue": "问号管的是整句话。找一找，哪一层已经把助动词放到了主语前？",
+      "structure": "外层是 Could you tell me ...?，内层是实验室在哪里。内层的主语为 the lab，系动词为 is。",
+      "rule": "疑问词引出的宾语从句用陈述语序。地点词 where 后面先放主语，再放系动词。",
+      "options": {
+        "A": "where is the lab 可以单独提问。放进 tell me 后要把 is 移到主语后面。",
+        "B": "where 后接 the lab is，主语在系动词之前，语序完整。",
+        "C": "does 跑到了内层主语前，仍是直接问句的语序。",
+        "D": "只有地点词和主语，缺少系动词。"
+      },
+      "transfer": {
+        "stem": "Do you know ___?",
+        "choices": ["when does the bus leave","when the bus leaving","when the bus leaves"],
+        "answer": "C",
+        "why": "外层的 Do 已经负责提问。内层用 the bus leaves，注意单数主语后的动词词尾。"
+      }
+    }
+  },
+  {
+    "id": "demo-g4",
+    "board": "定语从句",
+    "stem": "The student ___ bike was missing walked home.",
+    "options": {"A":"who","B":"whom","C":"which","D":"whose"},
+    "answer": "D",
+    "lesson": {
+      "skill": "所属关系",
+      "cue": "先把从句拿掉，看看是谁走回家的。再想想丢的是谁的自行车。",
+      "structure": "主句是 The student walked home。从句的主语是「这个学生的自行车」，谓语是 was missing。",
+      "rule": "空格后已有名词 bike，需要一个限定词说明归属。whose bike 表示「这个学生的自行车」。",
+      "options": {
+        "A": "who 可以替代人作主语，这里 bike 已经是从句主语的中心词。",
+        "B": "whom 作宾语，不能修饰后面的名词 bike。",
+        "C": "which 在此既不能指代这个学生，也不能表示所属。",
+        "D": "whose 连接先行词 student 和从句中的 bike，说明谁拥有这辆车。"
+      },
+      "transfer": {
+        "stem": "I met a writer ___ book won a prize.",
+        "choices": ["who","whose","whom"],
+        "answer": "B",
+        "why": "获奖的是书。book 前面需要说明书是谁写的，用 whose 表示归属。"
+      }
+    }
+  },
+  {
+    "id": "demo-g5",
+    "board": "定语从句",
+    "stem": "Our lab has a new printer, ___ can print on both sides.",
+    "options": {"A":"which","B":"that","C":"where","D":"who"},
+    "answer": "A",
+    "lesson": {
+      "skill": "逗号后的补充说明",
+      "cue": "逗号后面谁能双面打印？这个词在从句里要充当什么成分？",
+      "structure": "主句已说明实验室有一台新打印机。逗号后补充它的功能，can print 前面缺主语。",
+      "rule": "关系代词指物，又在非限制性定语从句里充当主语，用 which。",
+      "options": {
+        "A": "which 指向 printer，补上了 can print 的主语。",
+        "B": "that 可以引出限制性定语从句，在本句逗号后的补充说明中不能用。",
+        "C": "where 表示地点，不能充当打印这一动作的主语。",
+        "D": "who 通常指人，这里能双面打印的是机器。"
+      },
+      "transfer": {
+        "stem": "I found my key, ___ was under a chair.",
+        "choices": ["which","that","where"],
+        "answer": "A",
+        "why": "逗号后补充说明钥匙的位置，was 前缺主语，which 指代 my key。"
+      }
+    }
+  },
+  {
+    "id": "demo-g6",
+    "board": "定语从句",
+    "stem": "The room in ___ we met is now a small lab.",
+    "options": {"A":"where","B":"which","C":"that","D":"whom"},
+    "answer": "B",
+    "lesson": {
+      "skill": "介词提前",
+      "cue": "把「我们在这个房间见面」写成独立句。表示地点的介词已经出现了吗？",
+      "structure": "主句是 The room is now a small lab。从句还原为 we met in the room，in 已提前到空格前。",
+      "rule": "介词 in 后缺指物的宾语，用 which 指代房间。整个 in which 相当于 where。",
+      "options": {
+        "A": "单用 where 能表示「在那里」，保留前面的 in 就重复了。",
+        "B": "in which 对应 in the room，介词和宾语一一对应。",
+        "C": "介词提前时，不能紧接关系代词 that。",
+        "D": "whom 能作介词宾语，但指的是人。这里先行词是房间。"
+      },
+      "transfer": {
+        "stem": "This is the desk at ___ I write every day.",
+        "choices": ["where","that","which"],
+        "answer": "C",
+        "why": "还原成 I write at the desk。介词 at 已在空前，用 which 代替 the desk。"
+      }
+    }
+  },
+  {
+    "id": "demo-g7",
+    "board": "倒装与虚拟语气",
+    "stem": "Only after I opened the box ___ the note inside.",
+    "options": {"A":"I saw","B":"did I saw","C":"I did see","D":"did I see"},
+    "answer": "D",
+    "lesson": {
+      "skill": "Only 加状语前置",
+      "cue": "Only 限定的是时间还是主语？看清哪一段是时间从句，哪一段是主句。",
+      "structure": "Only after I opened the box 是前置时间状语。主句正常语序是 I saw the note inside。",
+      "rule": "Only 修饰的时间状语放在句首，主句部分倒装。用 did 承担过去时，实义动词恢复成 see。",
+      "options": {
+        "A": "I saw 保留了正常语序，漏掉了前置时间状语触发的倒装。",
+        "B": "did 已经表示过去，后面再用 saw 就重复标记了过去时。",
+        "C": "I did see 有强调作用，但助动词仍然放在主语后。",
+        "D": "did 放在 I 前，后面接原形 see。时间从句仍用 I opened。"
+      },
+      "transfer": {
+        "stem": "Only then ___ why the bus was late.",
+        "choices": ["we understood","did we understand","did we understood"],
+        "answer": "B",
+        "why": "Only then 将时间状语放到句首，主句用 did we understand。why 从句保持陈述语序。"
+      }
+    }
+  },
+  {
+    "id": "demo-g8",
+    "board": "倒装与虚拟语气",
+    "stem": "If we ___ the last bus yesterday, we would have arrived on time.",
+    "options": {"A":"catch","B":"would catch","C":"had caught","D":"have caught"},
+    "answer": "C",
+    "lesson": {
+      "skill": "对过去事实的假设",
+      "cue": "圈出昨天这个时间点，再看主句的结果发生在什么时候。",
+      "structure": "If 引出赶上末班车这一假设。主句的 would have arrived 说明本来有可能准时到，但实际没做到。",
+      "rule": "对过去未发生的事作假设，条件从句用过去完成时。catch 的过去分词是 caught。",
+      "options": {
+        "A": "catch 是原形，和 yesterday 以及过去的假设都不匹配。",
+        "B": "would catch 没有表达过去未实现的条件。",
+        "C": "had caught 与主句的 would have arrived 配套，表示昨天实际没赶上。",
+        "D": "have caught 是现在完成时。这里需要把条件放在过去作反事实假设。"
+      },
+      "transfer": {
+        "stem": "If I ___ the note last night, I would have called you.",
+        "choices": ["see","have seen","had seen"],
+        "answer": "C",
+        "why": "last night 和 would have called 指向过去。条件从句用 had seen，表示昨晚实际没有看到字条。"
+      }
+    }
+  },
+  {
+    "id": "demo-g9",
+    "board": "倒装与虚拟语气",
+    "stem": "I live far from campus. I wish I ___ closer now.",
+    "options": {"A":"live","B":"lived","C":"will live","D":"am living"},
+    "answer": "B",
+    "lesson": {
+      "skill": "wish 后的现在愿望",
+      "cue": "哪一个词说明愿望指向现在？愿望与现实是否一致？",
+      "structure": "第一句说明我住得远。第二句中 wish 后面的从句表达「现在要是住得近些就好了」。",
+      "rule": "wish 后表达与现在事实相反的愿望，通常用一般过去时。这里的过去式表示假设，时间仍是现在。",
+      "options": {
+        "A": "live 是一般现在时，适合陈述事实，缺少反事实的语气。",
+        "B": "lived 用过去式表达与当前住址相反的愿望。",
+        "C": "will live 指未来，与 now 以及眼下的愿望不合。",
+        "D": "am living 是现在进行时，在这里不能表达与现实相反的愿望。"
+      },
+      "transfer": {
+        "stem": "I have no time today. I wish I ___ a free hour now.",
+        "choices": ["had","have","will have"],
+        "answer": "A",
+        "why": "现在没有空闲时间，wish 后用 have 的过去式 had 表达眼下无法满足的愿望。"
+      }
+    }
+  }
+]

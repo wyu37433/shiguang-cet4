@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+._*
+.env*
+*.sqlite*
+*.db
+*.log
+*.heic
+*.m4b
+*.mp3
+*.epub
+*.pdf
+*.mov
+*.mp4
+private/
+backups/
